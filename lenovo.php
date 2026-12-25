@@ -12,7 +12,7 @@ if ($rawData === null) {
 $decoded = json_decode($rawData, true);
 if (json_last_error() === JSON_ERROR_NONE) {
     file_put_contents(
-        "sro.json",
+        "lenovo.json",
         json_encode($decoded, JSON_PRETTY_PRINT | JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNICODE)
     );
 }
