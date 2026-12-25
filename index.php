@@ -1,6 +1,6 @@
 <?php
 // Si se solicita ?json=1, devuelve el JSON limpio directamente (útil para auto-refresco)
-$jsonPath = __DIR__ . '/sro.json';
+$jsonPath = __DIR__ . '/lenovo.json';
 
 if (isset($_GET['json'])) {
     while (ob_get_level()) {
